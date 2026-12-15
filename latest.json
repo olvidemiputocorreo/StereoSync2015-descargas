@@ -1,15 +1,17 @@
 {
-  "version": "0.6.9",
+  "version": "0.7.0",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Tema claro, sorpresa de San Valentín con Wirey y la sección Conoce a la pandilla en Créditos.",
-    "en": "Light theme, a Valentine's surprise with Wirey and the Meet the gang section in Credits."
+    "es": "Actualización automática en Windows, ventana retro que siempre cabe, clic derecho en canciones y mejor diseño en tablet.",
+    "en": "Automatic updates on Windows, a retro window that always fits, right-click on songs and a better tablet layout."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.6.9/StereoSync-v0.6.9.apk",
-    "sha256": "442D1DBB38089B5EC280073CF990BD9CD55714C7051AF6A3032C89EA5E2AC6FC"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.0/StereoSync-v0.7.0.apk",
+    "sha256": "095CF0CE601FF188DB2A35B6FBC6AF1F3811A1B98BA5F774EB55DB4147BEEF3D"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.0/StereoSync-windows-v0.7.0.zip",
+    "sha256": "EAB113CC78C380768BC5ABAFE958C35E45ED90623B105191F52C40A89036DA0B",
+    "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

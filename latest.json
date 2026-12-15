@@ -1,13 +1,13 @@
 {
-  "version": "0.6.8",
+  "version": "0.6.9",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Beta cerrada: aviso de beta, buscar actualizaciones, seis idiomas, tablet y Windows en dos columnas, letra centrada y canción de Créditos.",
-    "en": "Closed beta: beta notice, update check, six languages, tablet and Windows two-column layout, centered lyrics and credits song."
+    "es": "Tema claro, sorpresa de San Valentín con Wirey y la sección Conoce a la pandilla en Créditos.",
+    "en": "Light theme, a Valentine's surprise with Wirey and the Meet the gang section in Credits."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.6.8/StereoSync-v0.6.8.apk",
-    "sha256": "CF11AA4168B8DC615E308A530D568F9C2F7C6EA1C5A026E147AB5C13D719FDEF"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.6.9/StereoSync-v0.6.9.apk",
+    "sha256": "442D1DBB38089B5EC280073CF990BD9CD55714C7051AF6A3032C89EA5E2AC6FC"
   },
   "windows": {
     "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"

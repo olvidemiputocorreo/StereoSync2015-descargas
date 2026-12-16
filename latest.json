@@ -1,17 +1,17 @@
 {
-  "version": "0.7.1",
+  "version": "0.8.0",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Velocidad de reproducción, el volumen baja poco a poco con el temporizador, modo privado y los ajustes de actualización ahora están en Sistema.",
-    "en": "Playback speed, volume fades out gradually with the sleep timer, private mode, and update settings now live under System."
+    "es": "Nueva sección Experimental en Ajustes: copias de seguridad, centro de notificaciones, casetes virtuales, sala de escucha y laboratorio de audio. Además: más ajustes en el reproductor retro, botones centrados en el clásico y ventana mini más pequeña.",
+    "en": "New Experimental section in Settings: backups, notification center, virtual cassettes, listening room and audio lab. Also: more settings in the retro player, centered buttons in the classic player and a smaller mini window."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.1/StereoSync-v0.7.1.apk",
-    "sha256": "7EC10EE0E5142A53805570885630BD100EC93992778000AB02296FD0ADDD1EA9"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.0/StereoSync-v0.8.0.apk",
+    "sha256": "3050B72C7F71C81AE531AD8ADF0C94090CD3D46529C7D35655D617C7BA27A859"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.1/StereoSync-windows-v0.7.1.zip",
-    "sha256": "5F8754FFBBA15DBACA497A2ED8453AB5EAF613A77BC76737AD082289D42A08CC",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.0/StereoSync-windows-v0.8.0.zip",
+    "sha256": "C0CE6D40A870B5949687AA490E880C05DBE050DEE7C2FFA5A66F7EB4BDB3095A",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

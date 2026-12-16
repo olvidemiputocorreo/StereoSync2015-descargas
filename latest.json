@@ -1,17 +1,17 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Actualización automática en Windows, ventana retro que siempre cabe, clic derecho en canciones y mejor diseño en tablet.",
-    "en": "Automatic updates on Windows, a retro window that always fits, right-click on songs and a better tablet layout."
+    "es": "Velocidad de reproducción, el volumen baja poco a poco con el temporizador, modo privado y los ajustes de actualización ahora están en Sistema.",
+    "en": "Playback speed, volume fades out gradually with the sleep timer, private mode, and update settings now live under System."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.0/StereoSync-v0.7.0.apk",
-    "sha256": "095CF0CE601FF188DB2A35B6FBC6AF1F3811A1B98BA5F774EB55DB4147BEEF3D"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.1/StereoSync-v0.7.1.apk",
+    "sha256": "7EC10EE0E5142A53805570885630BD100EC93992778000AB02296FD0ADDD1EA9"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.0/StereoSync-windows-v0.7.0.zip",
-    "sha256": "EAB113CC78C380768BC5ABAFE958C35E45ED90623B105191F52C40A89036DA0B",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.7.1/StereoSync-windows-v0.7.1.zip",
+    "sha256": "5F8754FFBBA15DBACA497A2ED8453AB5EAF613A77BC76737AD082289D42A08CC",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

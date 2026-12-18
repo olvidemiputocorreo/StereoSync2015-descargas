@@ -1,17 +1,17 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Casetes: ahora solo suenan sus canciones (y se repiten al acabar) y puedes quitar canciones desde el menú ⋮. El laboratorio de audio avisa al instante, con contador mientras trabaja.",
-    "en": "Cassettes: only their own songs play now (and they repeat at the end) and you can remove songs from the ⋮ menu. The audio lab reports back right away, with a timer while it works."
+    "es": "Las funciones nuevas ya están en su lugar en Ajustes (copias de seguridad, notificaciones, casetes, sala de escucha y laboratorio de audio). El reproductor de abajo ya no se encima con los botones de Android y se corrigió un fallo que a veces mostraba los datos de otra canción.",
+    "en": "The new features now live in their proper place in Settings (backups, notifications, cassettes, listening room and audio lab). The bottom player no longer overlaps the Android buttons, and a bug that sometimes showed another song's info was fixed."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.1/StereoSync-v0.8.1.apk",
-    "sha256": "2E4242F0A43623CA6C01382F8A22947377A06EC92B613A78A021006E83548EC4"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.2/StereoSync-v0.8.2.apk",
+    "sha256": "1C336CA0CECCD313C180736667D121B5FC6D89F2E7E61364CED800691F7638CD"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.1/StereoSync-windows-v0.8.1.zip",
-    "sha256": "26E172E56E85510E90CFA7A2DD430E653E3973C2F7E850B150BF4C881A3A6B37",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.2/StereoSync-windows-v0.8.2.zip",
+    "sha256": "74D5E051EB374CA98FCF295E73791A83E90470E5D0890BDF89D34FA587B31AD7",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

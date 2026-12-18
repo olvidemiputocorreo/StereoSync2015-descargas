@@ -1,17 +1,17 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Nueva sección Apariencia > Estilo de la app: elige Retro o Clásico para el reproductor y para las listas de la biblioteca (Retro muestra tus listas como casetes con etiqueta y color).",
-    "en": "New Appearance > App style section: pick Retro or Classic for the player and for the library lists (Retro shows your lists as cassettes with a label and color)."
+    "es": "Casetes nuevos: estilo Neón de plástico con brillo, color libre con ruleta, 3 stickers por casete (16 incluidos y los que crees tú con tu propia imagen y borde blanco), carretes que giran al sonar y un botón de play en cada casete.",
+    "en": "New cassettes: glossy plastic Neon style, free color wheel, 3 stickers per cassette (16 included plus your own made from any image with a white border), reels that spin while playing, and a play button on every cassette."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.3/StereoSync-v0.8.3.apk",
-    "sha256": "30B0CF2482A78E690280AD08268DC26EF45B1E98F4D97E04996BFFD4F940EB8F"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.4/StereoSync-v0.8.4.apk",
+    "sha256": "A15D2641DA49BC3CBDFB12A422CAF54BA554530077245AC49255190F422C6221"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.3/StereoSync-windows-v0.8.3.zip",
-    "sha256": "13560CE836F6647E0AC95391E03AED4E62B4DAD9FEA29D0B2800FDCD0C49BE31",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.4/StereoSync-windows-v0.8.4.zip",
+    "sha256": "B197F6EBF8B09C2AF254C74DD9EFDE09487AE32F5B20C825D7525E07BE263730",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

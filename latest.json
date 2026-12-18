@@ -1,17 +1,17 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Las funciones nuevas ya están en su lugar en Ajustes (copias de seguridad, notificaciones, casetes, sala de escucha y laboratorio de audio). El reproductor de abajo ya no se encima con los botones de Android y se corrigió un fallo que a veces mostraba los datos de otra canción.",
-    "en": "The new features now live in their proper place in Settings (backups, notifications, cassettes, listening room and audio lab). The bottom player no longer overlaps the Android buttons, and a bug that sometimes showed another song's info was fixed."
+    "es": "Nueva sección Apariencia > Estilo de la app: elige Retro o Clásico para el reproductor y para las listas de la biblioteca (Retro muestra tus listas como casetes con etiqueta y color).",
+    "en": "New Appearance > App style section: pick Retro or Classic for the player and for the library lists (Retro shows your lists as cassettes with a label and color)."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.2/StereoSync-v0.8.2.apk",
-    "sha256": "1C336CA0CECCD313C180736667D121B5FC6D89F2E7E61364CED800691F7638CD"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.3/StereoSync-v0.8.3.apk",
+    "sha256": "30B0CF2482A78E690280AD08268DC26EF45B1E98F4D97E04996BFFD4F940EB8F"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.2/StereoSync-windows-v0.8.2.zip",
-    "sha256": "74D5E051EB374CA98FCF295E73791A83E90470E5D0890BDF89D34FA587B31AD7",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.3/StereoSync-windows-v0.8.3.zip",
+    "sha256": "13560CE836F6647E0AC95391E03AED4E62B4DAD9FEA29D0B2800FDCD0C49BE31",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

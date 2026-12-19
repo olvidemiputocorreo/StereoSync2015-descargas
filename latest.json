@@ -1,17 +1,17 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.7",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Casetes nuevos: estilo Neón de plástico con brillo, color libre con ruleta, 3 stickers por casete (16 incluidos y los que crees tú con tu propia imagen y borde blanco), carretes que giran al sonar y un botón de play en cada casete.",
-    "en": "New cassettes: glossy plastic Neon style, free color wheel, 3 stickers per cassette (16 included plus your own made from any image with a white border), reels that spin while playing, and a play button on every cassette."
+    "es": "Casete nuevo (Cassette 2.0, transparente) como único estilo. Nuevo: canciones repetidas, tu resumen, buscar carátulas, exportar/importar listas, guardar la cola como lista, atajos al mantener presionado el ícono (Android) y el token de ListenBrainz ahora se guarda cifrado.",
+    "en": "New transparent Cassette 2.0 as the only cassette style. New: duplicate songs, your summary, find covers, export/import lists, save the queue as a list, app icon shortcuts (Android), and the ListenBrainz token is now stored encrypted."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.4/StereoSync-v0.8.4.apk",
-    "sha256": "A15D2641DA49BC3CBDFB12A422CAF54BA554530077245AC49255190F422C6221"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.7/StereoSync-v0.8.7.apk",
+    "sha256": "980D9CE88D5747834945083B00BD3AB86E0043376B80C2AFE430099F4BD41454"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.4/StereoSync-windows-v0.8.4.zip",
-    "sha256": "B197F6EBF8B09C2AF254C74DD9EFDE09487AE32F5B20C825D7525E07BE263730",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.7/StereoSync-windows-v0.8.7.zip",
+    "sha256": "2DD249ED9B7E183A01104056E640ED61DC6BCB2A075715526D9B0794AE902FF6",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

@@ -1,17 +1,17 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Casete nuevo (Cassette 2.0, transparente) como único estilo. Nuevo: canciones repetidas, tu resumen, buscar carátulas, exportar/importar listas, guardar la cola como lista, atajos al mantener presionado el ícono (Android) y el token de ListenBrainz ahora se guarda cifrado.",
-    "en": "New transparent Cassette 2.0 as the only cassette style. New: duplicate songs, your summary, find covers, export/import lists, save the queue as a list, app icon shortcuts (Android), and the ListenBrainz token is now stored encrypted."
+    "es": "Ahora los stickers del casete se colocan donde quieras: arrástralos, cambia su tamaño y gíralos (hasta 12). El código de la app va ofuscado y la política de privacidad está actualizada.",
+    "en": "Cassette stickers can now go anywhere: drag them, resize and rotate them (up to 12). The app code is now obfuscated and the privacy policy is updated."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.7/StereoSync-v0.8.7.apk",
-    "sha256": "980D9CE88D5747834945083B00BD3AB86E0043376B80C2AFE430099F4BD41454"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.8/StereoSync-v0.8.8.apk",
+    "sha256": "79A23A44E78B456963C4870D58A3EFA6D9556E21D51CCE8A6FA213AA89C55CBF"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.7/StereoSync-windows-v0.8.7.zip",
-    "sha256": "2DD249ED9B7E183A01104056E640EE61DC6BCB2A075715526D9B0794AE902FF6",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.8/StereoSync-windows-v0.8.8.zip",
+    "sha256": "7FE79A11B683C9B575EA1DDA686B3A0D03028552222A9B4513B6BB2A1CDEC49F",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }

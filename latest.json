@@ -1,17 +1,17 @@
 {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "min_version": "0.0.0",
   "notes": {
-    "es": "Ahora los stickers del casete se colocan donde quieras: arrástralos, cambia su tamaño y gíralos (hasta 12). El código de la app va ofuscado y la política de privacidad está actualizada.",
-    "en": "Cassette stickers can now go anywhere: drag them, resize and rotate them (up to 12). The app code is now obfuscated and the privacy policy is updated."
+    "es": "Avisos de cumpleaños: el de Roko (21 de diciembre) y uno para sus amigos que cumplen en diciembre. Salen una sola vez cada uno.",
+    "en": "Birthday notices: Roko's (December 21st) and one for his friends who have birthdays in December. Each one shows only once."
   },
   "android": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.8/StereoSync-v0.8.8.apk",
-    "sha256": "79A23A44E78B456963C4870D58A3EFA6D9556E21D51CCE8A6FA213AA89C55CBF"
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.9/StereoSync-v0.8.9.apk",
+    "sha256": "DD6A22EB35FDD8868283C5664AA329F8234EA620E19133CCEFE378D2264E7DA6"
   },
   "windows": {
-    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.8/StereoSync-windows-v0.8.8.zip",
-    "sha256": "7FE79A11B683C9B575EA1DDA686B3A0D03028552222A9B4513B6BB2A1CDEC49F",
+    "url": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/download/v0.8.9/StereoSync-windows-v0.8.9.zip",
+    "sha256": "7E5010EFDA27F9044C7853C6D563D9E8AAF34CE71EE2BC3123113F94AE1C023F",
     "page": "https://github.com/olvidemiputocorreo/StereoSync2015-descargas/releases/latest"
   }
 }
